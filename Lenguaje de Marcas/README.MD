@@ -1,7 +1,15 @@
-Nombre de la clase: Lenguaje de Marcas
-Descripción: 
-Docente: Pilar Perelló
-Curso: 1º DAM
+# IES-FAUSTI-BARBERA-DAM
+Repositorio para la gestión de fichero de 1DAM
+
+## 1DAM
+## Lenguaje de marcas:school: :computer:
+
+<ins>Profesor</ins>
+* Pilar Perelló 
+
+## Descipción de la asignatura
+En esta asignatura aprendemos los principios de la programación web y sus diferentes tipos
+
 
 # Clone this repository 
 $ git clone 
