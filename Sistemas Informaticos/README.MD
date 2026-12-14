@@ -1,16 +1,11 @@
-Nombre de la clase: Sistemas Informaticos
-Descripción: 
-Docente: Borja Mantecón
-Curso: 1º DAM
+# IES-FAUSTI-BARBERA-DAM
+Repositorio para la gestión de fichero de 1DAM
 
-# Clone this repository 
-$ git clone 
+## 1DAM
+## Sistemas Informaticos :school: :computer:
 
-# Go into the repository
-$ cd electron-markdownify
+<ins>Profesor</ins>
+* Borja Mantecón
 
-# Install dependencies
-$ npm install
-
-# Run the app
-$ npm start
+## Descipción de la asignatura
+Esta asignatura es un "repaso" de lo aprendido en el ciclo de grado medio
