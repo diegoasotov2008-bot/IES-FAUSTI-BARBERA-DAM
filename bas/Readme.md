@@ -1,17 +1,12 @@
-Nombre de la clase: Base de datos
-Descripción: 
-Docente: Sergio Laguna
-Curso: 1º DAM
+# IES-FAUSTI-BARBERA-DAM
+Repositorio para la gestión de fichero de 1DAM
 
-# Clone this repository 
-$ git clone 
+## 1DAM
+## Base de Datos :school: :computer:
 
-# Go into the repository
-$ cd electron-markdownify
+<ins>Profesor</ins>
+* Sergio Laguna Olmo
 
-# Install dependencies
-$ npm install
-
-# Run the app
-$ npm start
+## Descipción de la asignatura
+En está asignatura aprendemos a utilizar el lenguaje de programación llamado MySQL
 
