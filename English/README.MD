@@ -1,7 +1,15 @@
-Nombre de la clase: English
-Descripción: 
-Docente: Jorge Sanchez
-Curso: 1º DAM
+# IES-FAUSTI-BARBERA-DAM
+Repositorio para la gestión de fichero de 1DAM
+
+## 1DAM
+## English :school: :computer:
+
+<ins>Profesor</ins>
+* Jorge Sanchez
+
+## Descipción de la asignatura
+En esta asignatura aprendemos ingles ambientada al campo de la informatica
+
 
 # Clone this repository 
 $ git clone 
