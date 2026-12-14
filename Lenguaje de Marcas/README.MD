@@ -2,7 +2,7 @@
 Repositorio para la gestión de fichero de 1DAM
 
 ## 1DAM
-## Lenguaje de marcas:school: :computer:
+## Lenguaje de marcas :school: :computer:
 
 <ins>Profesor</ins>
 * Pilar Perelló 
